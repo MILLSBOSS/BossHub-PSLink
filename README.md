@@ -13,7 +13,9 @@ Based on chiaki-ng commit `ff62fe2c785e3871fed2ec3f2382083227d08d21`. Modified b
    (a separate program) knows when to show the enhanced picture.
 3. When started by BossHub (`BOSSHUB_PSLINK` environment variable set), the stream goes full screen
    so BossHub gets the full-resolution picture.
-4. Windows build workflow that publishes `BossHub-PSLink-win-x64.zip` releases.
+4. Windows build uses the MSYS2 UCRT64 environment (MSYS2 retired the Qt 6 packages for MINGW64);
+   `scripts/build-libplacebo-windows.sh` installs to the active MSYS2 prefix.
+5. Windows build workflow that publishes `BossHub-PSLink-win-x64.zip` releases.
 
 BossHub itself is a separate program; it only starts PSLink and shows its window.
 
